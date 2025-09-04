@@ -1,0 +1,17 @@
+[project]
+name = "basicchatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-genai>=1.32.0",
+    "ipykernel>=6.30.1",
+    "langchain>=0.3.27",
+    "langchain-google-genai>=2.1.10",
+    "langchain-groq>=0.3.7",
+    "langchain-tavily>=0.2.11",
+    "langgraph>=0.6.6",
+    "langsmith>=0.4.23",
+    "python-dotenv>=1.1.1",
+]
